@@ -1,0 +1,453 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0E86A6E5A1CF530B8C52137A /* CallSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3783F26D943DF0867FC71C50 /* CallSession.swift */; };
+		108FD18D92B1B3D9DDA995CB /* GoogleCalendarAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BAAF402EC745B9B33448F7C /* GoogleCalendarAPI.swift */; };
+		21F327E5A69FBCA23A8A22E1 /* NameVocabulary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24F33E7FE32E0EC8E1351175 /* NameVocabulary.swift */; };
+		220629BE541C24B105D98755 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24F8F6703D515D0B3640329B /* SettingsView.swift */; };
+		48D746D410E51C23D5E2799D /* AudioFormatConverter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D81B27A6AAE6055D04631DB /* AudioFormatConverter.swift */; };
+		53FB2D9B639F6CDB5E6E7C59 /* MeetingCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = C9D4040F6CC09186A3AE82D5 /* MeetingCard.swift */; };
+		5679BFC70A14676E11552A6D /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7959D71F8DB4BE75613F22D9 /* AppSettings.swift */; };
+		678E89767E1FDECBEA5714AB /* AttributionFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B70833954F0B85E55F25BD1E /* AttributionFilter.swift */; };
+		6C9D9A774DE4A69E7C6DF283 /* ConsentSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = FFB7D6D9E8A531073DA963A9 /* ConsentSheet.swift */; };
+		6D495719DF43BA8A28E866C6 /* CalendarService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F11E98342D85B7CE4A45EDE /* CalendarService.swift */; };
+		7B70A098EFFBCA7DC0BA3639 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FB86CDA81FA4C02F8883390 /* ContentView.swift */; };
+		842E5C74EF2655B8334A58B5 /* TranscriptView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A18D5B4A66BE1E1A4995C2C /* TranscriptView.swift */; };
+		8855120FD82D95C55DD6A4FB /* SystemAudioCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = C471B0334CA594FC8317BCD6 /* SystemAudioCapture.swift */; };
+		8AD8E31994AD621F38930638 /* RecentTranscriptsPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4E3DD99A3EEF1373465B278 /* RecentTranscriptsPanel.swift */; };
+		8CE61F342021C57CF5FFBF4F /* GoogleAuth.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A303D8E1C4017CA4EE58D45 /* GoogleAuth.swift */; };
+		9467C573438BB9157005E937 /* CallRecorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3D30331860CD2BA634DCF2E /* CallRecorder.swift */; };
+		A5E05F87A4886FA62465125F /* MarkdownTranscriptWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D15261F70F7ED86F78502D84 /* MarkdownTranscriptWriter.swift */; };
+		A64BA11295E21F6EE166C80E /* MicrophoneCapture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BEC5BD3C7425EDF0CC9AF01 /* MicrophoneCapture.swift */; };
+		B3840D755B9A6E51D51A70B4 /* LiveTranscriber.swift in Sources */ = {isa = PBXBuildFile; fileRef = D324BF07AB6D9CA35E751201 /* LiveTranscriber.swift */; };
+		C876B33FCBE10906EE8344E2 /* LoopbackServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F28A54BA64A66B505A28D285 /* LoopbackServer.swift */; };
+		CC5EF86213680D2C9F14BE27 /* DrCraneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87F60CD11F2368D70138FC45 /* DrCraneApp.swift */; };
+		D7E7E302D301E0E39CE5564D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F6FB5B240AEC75138ACEC593 /* Assets.xcassets */; };
+		F512083C3291617BDC4CC8ED /* TranscriptLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78121C40367EDD00121717F6 /* TranscriptLibrary.swift */; };
+		F95371B87A3047326398C228 /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75F3E5F121508F8CBEF8B37F /* Keychain.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0A18D5B4A66BE1E1A4995C2C /* TranscriptView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptView.swift; sourceTree = "<group>"; };
+		0D81B27A6AAE6055D04631DB /* AudioFormatConverter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioFormatConverter.swift; sourceTree = "<group>"; };
+		0FB86CDA81FA4C02F8883390 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		18232A7A0BEFC0C24A125929 /* DrCrane.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DrCrane.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		24F33E7FE32E0EC8E1351175 /* NameVocabulary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NameVocabulary.swift; sourceTree = "<group>"; };
+		24F8F6703D515D0B3640329B /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		2BAAF402EC745B9B33448F7C /* GoogleCalendarAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleCalendarAPI.swift; sourceTree = "<group>"; };
+		3783F26D943DF0867FC71C50 /* CallSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallSession.swift; sourceTree = "<group>"; };
+		3F11E98342D85B7CE4A45EDE /* CalendarService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarService.swift; sourceTree = "<group>"; };
+		44FC22ABBF9EC6A570E13CF8 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		75F3E5F121508F8CBEF8B37F /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		78121C40367EDD00121717F6 /* TranscriptLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptLibrary.swift; sourceTree = "<group>"; };
+		7959D71F8DB4BE75613F22D9 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		85C90C5C244A748102F3C092 /* DrCrane.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = DrCrane.entitlements; sourceTree = "<group>"; };
+		87F60CD11F2368D70138FC45 /* DrCraneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DrCraneApp.swift; sourceTree = "<group>"; };
+		8A303D8E1C4017CA4EE58D45 /* GoogleAuth.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleAuth.swift; sourceTree = "<group>"; };
+		8BEC5BD3C7425EDF0CC9AF01 /* MicrophoneCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MicrophoneCapture.swift; sourceTree = "<group>"; };
+		A4E3DD99A3EEF1373465B278 /* RecentTranscriptsPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecentTranscriptsPanel.swift; sourceTree = "<group>"; };
+		B70833954F0B85E55F25BD1E /* AttributionFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttributionFilter.swift; sourceTree = "<group>"; };
+		C3D30331860CD2BA634DCF2E /* CallRecorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CallRecorder.swift; sourceTree = "<group>"; };
+		C471B0334CA594FC8317BCD6 /* SystemAudioCapture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemAudioCapture.swift; sourceTree = "<group>"; };
+		C9D4040F6CC09186A3AE82D5 /* MeetingCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MeetingCard.swift; sourceTree = "<group>"; };
+		D15261F70F7ED86F78502D84 /* MarkdownTranscriptWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownTranscriptWriter.swift; sourceTree = "<group>"; };
+		D324BF07AB6D9CA35E751201 /* LiveTranscriber.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveTranscriber.swift; sourceTree = "<group>"; };
+		F28A54BA64A66B505A28D285 /* LoopbackServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoopbackServer.swift; sourceTree = "<group>"; };
+		F6FB5B240AEC75138ACEC593 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FFB7D6D9E8A531073DA963A9 /* ConsentSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConsentSheet.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		499E6F539E000810DB0136C5 /* Audio */ = {
+			isa = PBXGroup;
+			children = (
+				0D81B27A6AAE6055D04631DB /* AudioFormatConverter.swift */,
+				8BEC5BD3C7425EDF0CC9AF01 /* MicrophoneCapture.swift */,
+				C471B0334CA594FC8317BCD6 /* SystemAudioCapture.swift */,
+			);
+			path = Audio;
+			sourceTree = "<group>";
+		};
+		5BC4D410793992837152794A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				FFB7D6D9E8A531073DA963A9 /* ConsentSheet.swift */,
+				0FB86CDA81FA4C02F8883390 /* ContentView.swift */,
+				C9D4040F6CC09186A3AE82D5 /* MeetingCard.swift */,
+				A4E3DD99A3EEF1373465B278 /* RecentTranscriptsPanel.swift */,
+				24F8F6703D515D0B3640329B /* SettingsView.swift */,
+				0A18D5B4A66BE1E1A4995C2C /* TranscriptView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		66CB725D1612514B6436FC12 /* DrCrane */ = {
+			isa = PBXGroup;
+			children = (
+				F6FB5B240AEC75138ACEC593 /* Assets.xcassets */,
+				85C90C5C244A748102F3C092 /* DrCrane.entitlements */,
+				87F60CD11F2368D70138FC45 /* DrCraneApp.swift */,
+				44FC22ABBF9EC6A570E13CF8 /* Info.plist */,
+				499E6F539E000810DB0136C5 /* Audio */,
+				E988546AB931952C36BA0A7A /* Calendar */,
+				CD79D6F53766EAB6C3209DF3 /* Model */,
+				CBE42DB3103D0F4ABA4B744F /* Storage */,
+				674437527785773DF6F2BD98 /* Transcription */,
+				5BC4D410793992837152794A /* Views */,
+			);
+			path = DrCrane;
+			sourceTree = "<group>";
+		};
+		674437527785773DF6F2BD98 /* Transcription */ = {
+			isa = PBXGroup;
+			children = (
+				B70833954F0B85E55F25BD1E /* AttributionFilter.swift */,
+				D324BF07AB6D9CA35E751201 /* LiveTranscriber.swift */,
+				24F33E7FE32E0EC8E1351175 /* NameVocabulary.swift */,
+			);
+			path = Transcription;
+			sourceTree = "<group>";
+		};
+		7F0AE3FA098A59ED3ABA94FE = {
+			isa = PBXGroup;
+			children = (
+				66CB725D1612514B6436FC12 /* DrCrane */,
+				ACD09034FF6629051AE1E4F5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		ACD09034FF6629051AE1E4F5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				18232A7A0BEFC0C24A125929 /* DrCrane.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		CBE42DB3103D0F4ABA4B744F /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				75F3E5F121508F8CBEF8B37F /* Keychain.swift */,
+				D15261F70F7ED86F78502D84 /* MarkdownTranscriptWriter.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		CD79D6F53766EAB6C3209DF3 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				7959D71F8DB4BE75613F22D9 /* AppSettings.swift */,
+				3F11E98342D85B7CE4A45EDE /* CalendarService.swift */,
+				C3D30331860CD2BA634DCF2E /* CallRecorder.swift */,
+				3783F26D943DF0867FC71C50 /* CallSession.swift */,
+				78121C40367EDD00121717F6 /* TranscriptLibrary.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		E988546AB931952C36BA0A7A /* Calendar */ = {
+			isa = PBXGroup;
+			children = (
+				8A303D8E1C4017CA4EE58D45 /* GoogleAuth.swift */,
+				2BAAF402EC745B9B33448F7C /* GoogleCalendarAPI.swift */,
+				F28A54BA64A66B505A28D285 /* LoopbackServer.swift */,
+			);
+			path = Calendar;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B7E3B571B76AC6EF0DDA5887 /* DrCrane */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BFC43ACADF58D3B38111CE7D /* Build configuration list for PBXNativeTarget "DrCrane" */;
+			buildPhases = (
+				D0B2177F2F1ED46FF5227113 /* Sources */,
+				A4FF0CD4D69DAD5F0F657D86 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DrCrane;
+			packageProductDependencies = (
+			);
+			productName = DrCrane;
+			productReference = 18232A7A0BEFC0C24A125929 /* DrCrane.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8B937126BBF50BA99EC361F1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					B7E3B571B76AC6EF0DDA5887 = {
+						DevelopmentTeam = 366SKGYN74;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 87B763D89B59B649C01F6E80 /* Build configuration list for PBXProject "DrCrane" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 7F0AE3FA098A59ED3ABA94FE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = ACD09034FF6629051AE1E4F5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B7E3B571B76AC6EF0DDA5887 /* DrCrane */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A4FF0CD4D69DAD5F0F657D86 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D7E7E302D301E0E39CE5564D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D0B2177F2F1ED46FF5227113 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5679BFC70A14676E11552A6D /* AppSettings.swift in Sources */,
+				678E89767E1FDECBEA5714AB /* AttributionFilter.swift in Sources */,
+				48D746D410E51C23D5E2799D /* AudioFormatConverter.swift in Sources */,
+				6D495719DF43BA8A28E866C6 /* CalendarService.swift in Sources */,
+				9467C573438BB9157005E937 /* CallRecorder.swift in Sources */,
+				0E86A6E5A1CF530B8C52137A /* CallSession.swift in Sources */,
+				6C9D9A774DE4A69E7C6DF283 /* ConsentSheet.swift in Sources */,
+				7B70A098EFFBCA7DC0BA3639 /* ContentView.swift in Sources */,
+				CC5EF86213680D2C9F14BE27 /* DrCraneApp.swift in Sources */,
+				8CE61F342021C57CF5FFBF4F /* GoogleAuth.swift in Sources */,
+				108FD18D92B1B3D9DDA995CB /* GoogleCalendarAPI.swift in Sources */,
+				F95371B87A3047326398C228 /* Keychain.swift in Sources */,
+				B3840D755B9A6E51D51A70B4 /* LiveTranscriber.swift in Sources */,
+				C876B33FCBE10906EE8344E2 /* LoopbackServer.swift in Sources */,
+				A5E05F87A4886FA62465125F /* MarkdownTranscriptWriter.swift in Sources */,
+				53FB2D9B639F6CDB5E6E7C59 /* MeetingCard.swift in Sources */,
+				A64BA11295E21F6EE166C80E /* MicrophoneCapture.swift in Sources */,
+				21F327E5A69FBCA23A8A22E1 /* NameVocabulary.swift in Sources */,
+				8AD8E31994AD621F38930638 /* RecentTranscriptsPanel.swift in Sources */,
+				220629BE541C24B105D98755 /* SettingsView.swift in Sources */,
+				8855120FD82D95C55DD6A4FB /* SystemAudioCapture.swift in Sources */,
+				F512083C3291617BDC4CC8ED /* TranscriptLibrary.swift in Sources */,
+				842E5C74EF2655B8334A58B5 /* TranscriptView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		48A79BE6C7B0868409F8ACDD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = DrCrane/DrCrane.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DrCrane/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.fouzi.DrCrane;
+				PRODUCT_NAME = "Dr. Crane";
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		95810A5FBB91E4611AA724B3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 366SKGYN74;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		A7CFFC875757C4932740D607 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = DrCrane/DrCrane.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = DrCrane/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.fouzi.DrCrane;
+				PRODUCT_NAME = "Dr. Crane";
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		F51A68A88F4D09A936537619 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 366SKGYN74;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		87B763D89B59B649C01F6E80 /* Build configuration list for PBXProject "DrCrane" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F51A68A88F4D09A936537619 /* Debug */,
+				95810A5FBB91E4611AA724B3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		BFC43ACADF58D3B38111CE7D /* Build configuration list for PBXNativeTarget "DrCrane" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7CFFC875757C4932740D607 /* Debug */,
+				48A79BE6C7B0868409F8ACDD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8B937126BBF50BA99EC361F1 /* Project object */;
+}

@@ -1,0 +1,44 @@
+name: DrCrane
+options:
+  bundleIdPrefix: com.fouzi
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: minimal
+    MACOSX_DEPLOYMENT_TARGET: "26.0"
+    ENABLE_HARDENED_RUNTIME: YES
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY: "Apple Development"
+    DEVELOPMENT_TEAM: 366SKGYN74
+targets:
+  DrCrane:
+    type: application
+    platform: macOS
+    sources:
+      - path: DrCrane
+    info:
+      path: DrCrane/Info.plist
+      properties:
+        CFBundleDisplayName: Dr. Crane
+        LSMinimumSystemVersion: "26.0"
+        NSMicrophoneUsageDescription: Dr. Crane records your microphone so your side of a call can be transcribed into your notes.
+        NSAudioCaptureUsageDescription: Dr. Crane captures system audio so the other participants on a call can be transcribed.
+        NSScreenCaptureUsageDescription: Dr. Crane uses macOS system audio capture to hear the other side of your calls. No video or screen content is saved.
+    entitlements:
+      path: DrCrane/DrCrane.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.device.audio-input: true
+        com.apple.security.files.user-selected.read-write: true
+        com.apple.security.files.bookmarks.app-scope: true
+        com.apple.security.network.client: true
+        com.apple.security.network.server: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.fouzi.DrCrane
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        PRODUCT_NAME: "Dr. Crane"
